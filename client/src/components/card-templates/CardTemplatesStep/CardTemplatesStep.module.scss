@@ -1,0 +1,60 @@
+/*!
+ * Copyright (c) 2026 PLANKA Software GmbH
+ * Licensed under the Fair Use License: https://github.com/plankanban/planka/blob/master/LICENSE.md
+ */
+
+:global(#app) {
+  .menu {
+    margin: 0 -12px 8px;
+    max-height: 45vh;
+    overflow-y: auto;
+    width: calc(100% + 24px);
+  }
+
+  .menuItem {
+    align-items: center;
+    display: flex;
+    gap: 6px;
+    justify-content: space-between;
+    margin: 0;
+  }
+
+  .applyButton {
+    background: transparent;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    flex: 1;
+    gap: 8px;
+    min-width: 0;
+    padding: 8px 0;
+    text-align: left;
+  }
+
+  .menuItemIcon {
+    flex: 0 0 auto;
+  }
+
+  .applyButton span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .actions {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 4px;
+  }
+
+  .editForm {
+    display: flex;
+    gap: 6px;
+  }
+
+  .empty {
+    color: #7a869a;
+    padding: 8px 0;
+  }
+}

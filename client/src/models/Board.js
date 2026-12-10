@@ -74,6 +74,7 @@ export default class extends BaseModel {
       getDefault: () => false,
     }),
     filterLists: many('List', 'filterBoards'),
+    cardTemplates: many('CardTemplate', 'board'),
   };
 
   static reducer({ type, payload }, Board) {
@@ -525,6 +526,7 @@ export default class extends BaseModel {
       labelModel.deleteWithRelated();
     });
 
+    this.cardTemplates.delete();
     this.deleteListsWithRelated(soft);
     this.notificationServices.delete();
   }

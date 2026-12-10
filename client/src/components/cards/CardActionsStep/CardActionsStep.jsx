@@ -237,6 +237,15 @@ const CardActionsStep = React.memo(({ cardId, defaultStep, onNameEdit, onClose }
     onClose();
   }, [cardId, onClose, dispatch]);
 
+  const handleSaveAsTemplateClick = useCallback(() => {
+    dispatch(
+      entryActions.createCardTemplateFromCard(cardId, {
+        name: card.name,
+      }),
+    );
+    onClose();
+  }, [card.name, cardId, dispatch, onClose]);
+
   const handleRestoreClick = useCallback(() => {
     dispatch(entryActions.moveCard(cardId, card.prevListId, undefined, true));
   }, [cardId, card.prevListId, dispatch]);
@@ -473,6 +482,14 @@ const CardActionsStep = React.memo(({ cardId, defaultStep, onNameEdit, onClose }
             <Menu.Item className={styles.menuItem} onClick={handleDuplicateClick}>
               <Icon name="copy outline" className={styles.menuItemIcon} />
               {t('action.duplicateCard', {
+                context: 'title',
+              })}
+            </Menu.Item>
+          )}
+          {canDuplicate && (
+            <Menu.Item className={styles.menuItem} onClick={handleSaveAsTemplateClick}>
+              <Icon name="bookmark outline" className={styles.menuItemIcon} />
+              {t('action.saveAsCardTemplate', {
                 context: 'title',
               })}
             </Menu.Item>

@@ -230,6 +230,10 @@ module.exports.routes = {
   'PATCH /api/labels/:id': 'labels/update',
   'DELETE /api/labels/:id': 'labels/delete',
 
+  'POST /api/boards/:boardId/card-templates': 'card-templates/create',
+  'PATCH /api/card-templates/:id': 'card-templates/update',
+  'DELETE /api/card-templates/:id': 'card-templates/delete',
+
   'POST /api/boards/:boardId/lists': 'lists/create',
   'GET /api/lists/:id': 'lists/show',
   'PATCH /api/lists/:id': 'lists/update',

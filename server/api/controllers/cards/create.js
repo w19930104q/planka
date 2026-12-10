@@ -26,10 +26,10 @@
  *         application/json:
  *           schema:
  *             type: object
- *             required:
- *               - type
- *               - name
  *             properties:
+ *               cardTemplateId:
+ *                 type: string
+ *                 description: ID of a card template used to populate the new card
  *               type:
  *                 type: string
  *                 enum: [project, story]
@@ -107,11 +107,17 @@ const { isDueDate, isStopwatch } = require('../../../utils/validators');
 const { idInput } = require('../../../utils/inputs');
 
 const Errors = {
+  BAD_REQUEST: {
+    badRequest: 'Bad request',
+  },
   NOT_ENOUGH_RIGHTS: {
     notEnoughRights: 'Not enough rights',
   },
   LIST_NOT_FOUND: {
     listNotFound: 'List not found',
+  },
+  CARD_TEMPLATE_NOT_FOUND: {
+    cardTemplateNotFound: 'Card template not found',
   },
   POSITION_MUST_BE_PRESENT: {
     positionMustBePresent: 'Position must be present',
@@ -127,7 +133,6 @@ module.exports = {
     type: {
       type: 'string',
       isIn: Object.values(Card.Types),
-      required: true,
     },
     position: {
       type: 'number',
@@ -137,7 +142,6 @@ module.exports = {
     name: {
       type: 'string',
       maxLength: 1024,
-      required: true,
     },
     description: {
       type: 'string',
@@ -157,13 +161,20 @@ module.exports = {
       type: 'json',
       custom: isStopwatch,
     },
+    cardTemplateId: idInput,
   },
 
   exits: {
+    badRequest: {
+      responseType: 'badRequest',
+    },
     notEnoughRights: {
       responseType: 'forbidden',
     },
     listNotFound: {
+      responseType: 'notFound',
+    },
+    cardTemplateNotFound: {
       responseType: 'notFound',
     },
     positionMustBePresent: {
@@ -191,7 +202,7 @@ module.exports = {
       throw Errors.NOT_ENOUGH_RIGHTS;
     }
 
-    const values = _.pick(inputs, [
+    let values = _.pick(inputs, [
       'type',
       'position',
       'name',
@@ -199,7 +210,30 @@ module.exports = {
       'dueDate',
       'isDueCompleted',
       'stopwatch',
+      'cardTemplateId',
     ]);
+
+    let cardTemplate;
+    if (inputs.cardTemplateId) {
+      cardTemplate = await CardTemplate.qm.getOneById(inputs.cardTemplateId, {
+        boardId: board.id,
+      });
+
+      if (!cardTemplate) {
+        throw Errors.CARD_TEMPLATE_NOT_FOUND;
+      }
+
+      values = {
+        ..._.pick(cardTemplate, ['type', 'name', 'description']),
+        ..._.omit(values, ['cardTemplateId']),
+      };
+    } else {
+      values = _.omit(values, ['cardTemplateId']);
+    }
+
+    if (!cardTemplate && (!values.type || !values.name)) {
+      throw Errors.BAD_REQUEST;
+    }
 
     const card = await sails.helpers.cards.createOne
       .with({
@@ -214,8 +248,21 @@ module.exports = {
       })
       .intercept('positionMustBeInValues', () => Errors.POSITION_MUST_BE_PRESENT);
 
+    let templateIncluded;
+    if (cardTemplate) {
+      templateIncluded = await sails.helpers.cardTemplates.applyOneToCard.with({
+        template: cardTemplate,
+        card,
+        board,
+        request: this.req,
+      });
+    }
+
     return {
       item: card,
+      ...(templateIncluded && {
+        included: templateIncluded,
+      }),
     };
   },
 };

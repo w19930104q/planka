@@ -204,6 +204,7 @@ module.exports = {
 
     const boardMemberships = await BoardMembership.qm.getByBoardId(board.id);
     const labels = await Label.qm.getByBoardId(board.id);
+    const cardTemplates = await CardTemplate.qm.getByBoardId(board.id);
     const lists = await List.qm.getByBoardId(board.id);
 
     const finiteLists = lists.filter((list) => sails.helpers.lists.isFinite(list));
@@ -263,6 +264,7 @@ module.exports = {
       included: {
         boardMemberships,
         labels,
+        cardTemplates,
         lists,
         cards,
         cardMemberships,

@@ -124,7 +124,52 @@ export function* handleCardsUpdate(cards, activities) {
   yield put(actions.handleCardsUpdate(cards, activities));
 }
 
+function* fetchCreatedCard(card) {
+  const response = yield call(request, api.getCard, card.id);
+  const {
+    item: fetchedCard,
+    included: {
+      users,
+      cardMemberships,
+      cardLabels,
+      taskLists,
+      tasks,
+      attachments,
+      customFieldGroups,
+      customFields,
+      customFieldValues,
+    },
+  } = response;
+
+  yield put(
+    actions.handleCardCreate(
+      fetchedCard,
+      users,
+      cardMemberships,
+      cardLabels,
+      taskLists,
+      tasks,
+      attachments,
+      customFieldGroups,
+      customFields,
+      customFieldValues,
+    ),
+  );
+}
+
 export function* createCard(listId, data, index, autoOpen) {
+  if (data.cardTemplateId) {
+    try {
+      const { item: createdCard } = yield call(request, api.createCard, listId, data);
+      yield call(fetchCreatedCard, createdCard);
+    } catch {
+      // The global request layer handles authentication redirects; the form
+      // remains open when another validation error is returned.
+    }
+
+    return;
+  }
+
   const localId = yield call(createLocalId);
   const list = yield select(selectors.selectListById, listId);
 

@@ -18,6 +18,7 @@ import { useClosable, useForm, useNestedRef } from '../../../hooks';
 import { isComposing, isModifierKeyPressed } from '../../../utils/event-helpers';
 import { CardTypeIcons } from '../../../constants/Icons';
 import SelectCardTypeStep from '../SelectCardTypeStep';
+import CardTemplatesStep from '../../card-templates/CardTemplatesStep';
 
 import styles from './AddCard.module.scss';
 
@@ -25,9 +26,13 @@ const DEFAULT_DATA = {
   name: '',
 };
 
-const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
+const AddCard = React.memo(({ isOpened, className, listId, onCreate, onClose }) => {
+  const currentListId = useSelector(selectors.selectCurrentListId);
+  const firstKanbanListId = useSelector(selectors.selectFirstKanbanListId);
   const { defaultCardType: defaultType, limitCardTypesToDefaultOne: limitTypesToDefaultOne } =
     useSelector(selectors.selectCurrentBoard);
+
+  const targetListId = listId || currentListId || firstKanbanListId;
 
   const [t] = useTranslation();
   const prevDefaultType = usePrevious(defaultType);
@@ -43,6 +48,7 @@ const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
   const [nameFieldRef, handleNameFieldRef] = useNestedRef();
   const [submitButtonRef, handleSubmitButtonRef] = useNestedRef();
   const [selectTypeButtonRef, handleSelectTypeButtonRef] = useNestedRef();
+  const [templateButtonRef, handleTemplateButtonRef] = useNestedRef();
 
   const submit = useCallback(
     (autoOpen) => {
@@ -113,6 +119,10 @@ const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
     nameFieldRef.current.focus();
   }, [deactivateClosable, nameFieldRef]);
 
+  const handleTemplatesClose = useCallback(() => {
+    deactivateClosable();
+  }, [deactivateClosable]);
+
   const handleAwayClick = useCallback(() => {
     if (!isOpened || isClosableActiveRef.current) {
       return;
@@ -126,7 +136,7 @@ const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
   }, [nameFieldRef]);
 
   const clickAwayProps = useClickAwayListener(
-    [nameFieldRef, submitButtonRef, selectTypeButtonRef],
+    [nameFieldRef, submitButtonRef, selectTypeButtonRef, templateButtonRef],
     handleAwayClick,
     handleClickAwayCancel,
   );
@@ -153,6 +163,11 @@ const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
   const SelectCardTypePopup = usePopup(SelectCardTypeStep, {
     onOpen: activateClosable,
     onClose: handleSelectTypeClose,
+  });
+
+  const CardTemplatesPopup = usePopup(CardTemplatesStep, {
+    onOpen: activateClosable,
+    onClose: handleTemplatesClose,
   });
 
   return (
@@ -195,6 +210,19 @@ const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
             {t(`common.${data.type}`)}
           </Button>
         </SelectCardTypePopup>
+        {targetListId && (
+          <CardTemplatesPopup listId={targetListId}>
+            <Button
+              {...clickAwayProps} // eslint-disable-line react/jsx-props-no-spreading
+              ref={handleTemplateButtonRef}
+              type="button"
+              className={classNames(styles.button, styles.templateButton)}
+            >
+              <Icon name="clone" className={styles.templateButtonIcon} />
+              {t('common.cardTemplates')}
+            </Button>
+          </CardTemplatesPopup>
+        )}
       </div>
     </Form>
   );
@@ -203,6 +231,7 @@ const AddCard = React.memo(({ isOpened, className, onCreate, onClose }) => {
 AddCard.propTypes = {
   isOpened: PropTypes.bool,
   className: PropTypes.string,
+  listId: PropTypes.string,
   onCreate: PropTypes.func.isRequired,
   onClose: PropTypes.func.isRequired,
 };
@@ -210,6 +239,7 @@ AddCard.propTypes = {
 AddCard.defaultProps = {
   isOpened: true,
   className: undefined,
+  listId: undefined,
 };
 
 export default AddCard;
