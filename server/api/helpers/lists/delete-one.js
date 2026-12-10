@@ -45,6 +45,22 @@ module.exports = {
     const list = await List.qm.deleteOne(inputs.record.id);
 
     if (list) {
+      const recurringRules = await RecurringCardRule.find({
+        listId: inputs.record.id,
+      }).select('id');
+      const recurringRuleIds = sails.helpers.utils.mapRecords(recurringRules);
+
+      if (recurringRuleIds.length > 0) {
+        await RecurringCardGeneration.destroy({
+          ruleId: recurringRuleIds,
+          status: RecurringCardGeneration.Statuses.PENDING,
+        }).fetch();
+      }
+
+      await RecurringCardRule.qm.delete({
+        listId: inputs.record.id,
+      });
+
       sails.sockets.broadcast(
         `board:${list.boardId}`,
         'listDelete',

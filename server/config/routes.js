@@ -240,11 +240,22 @@ module.exports.routes = {
 
   'GET /api/lists/:listId/cards': 'cards/index',
   'POST /api/lists/:listId/cards': 'cards/create',
+
+  'GET /api/lists/:listId/recurring-card-rules': 'recurring-card-rules/index',
+  'POST /api/lists/:listId/recurring-card-rules': 'recurring-card-rules/create',
+
   'GET /api/cards/:id': 'cards/show',
   'PATCH /api/cards/:id': 'cards/update',
   'POST /api/cards/:id/duplicate': 'cards/duplicate',
   'POST /api/cards/:id/read-notifications': 'cards/read-notifications',
   'DELETE /api/cards/:id': 'cards/delete',
+
+  'POST /api/recurring-card-rules/process-due': 'recurring-card-rules/process-due',
+  'GET /api/recurring-card-rules/:id': 'recurring-card-rules/show',
+  'PATCH /api/recurring-card-rules/:id': 'recurring-card-rules/update',
+  'POST /api/recurring-card-rules/:id/pause': 'recurring-card-rules/pause',
+  'POST /api/recurring-card-rules/:id/resume': 'recurring-card-rules/resume',
+  'DELETE /api/recurring-card-rules/:id': 'recurring-card-rules/delete',
   'POST /api/cards/:cardId/card-memberships': 'card-memberships/create',
   'DELETE /api/cards/:cardId/card-memberships/userId::userId': 'card-memberships/delete',
   'POST /api/cards/:cardId/card-labels': 'card-labels/create',

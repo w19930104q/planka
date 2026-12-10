@@ -18,6 +18,7 @@ import EditColorStep from './EditColorStep';
 import SortStep from './SortStep';
 import MoveStep from './MoveStep';
 import SelectListTypeStep from '../SelectListTypeStep';
+import RecurringCardsStep from './RecurringCardsStep';
 import ConfirmationStep from '../../common/ConfirmationStep';
 import ArchiveCardsStep from '../../cards/ArchiveCardsStep';
 
@@ -28,6 +29,7 @@ const StepTypes = {
   EDIT_COLOR: 'EDIT_COLOR',
   SORT: 'SORT',
   MOVE: 'MOVE',
+  RECURRING_CARDS: 'RECURRING_CARDS',
   ARCHIVE_CARDS: 'ARCHIVE_CARDS',
   DELETE: 'DELETE',
 };
@@ -82,6 +84,10 @@ const ActionsStep = React.memo(({ listId, onNameEdit, onCardAdd, onClose }) => {
     openStep(StepTypes.MOVE);
   }, [openStep]);
 
+  const handleRecurringCardsClick = useCallback(() => {
+    openStep(StepTypes.RECURRING_CARDS);
+  }, [openStep]);
+
   const handleArchiveCardsClick = useCallback(() => {
     openStep(StepTypes.ARCHIVE_CARDS);
   }, [openStep]);
@@ -110,6 +116,8 @@ const ActionsStep = React.memo(({ listId, onNameEdit, onCardAdd, onClose }) => {
         return <SortStep listId={listId} onBack={handleBack} onClose={onClose} />;
       case StepTypes.MOVE:
         return <MoveStep id={listId} onBack={handleBack} onClose={onClose} />;
+      case StepTypes.RECURRING_CARDS:
+        return <RecurringCardsStep listId={listId} onBack={handleBack} onClose={onClose} />;
       case StepTypes.ARCHIVE_CARDS:
         return <ArchiveCardsStep listId={listId} onBack={handleBack} onClose={onClose} />;
       case StepTypes.DELETE:
@@ -170,6 +178,10 @@ const ActionsStep = React.memo(({ listId, onNameEdit, onCardAdd, onClose }) => {
             {t('action.moveList', {
               context: 'title',
             })}
+          </Menu.Item>
+          <Menu.Item className={styles.menuItem} onClick={handleRecurringCardsClick}>
+            <Icon name="repeat" className={styles.menuItemIcon} />
+            周期巡检
           </Menu.Item>
           {list.type === ListTypes.CLOSED && (
             <Menu.Item className={styles.menuItem} onClick={handleArchiveCardsClick}>

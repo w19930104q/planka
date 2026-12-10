@@ -33,6 +33,20 @@ module.exports = {
       boardId: boardIdOrIds,
     });
 
+    const recurringRules = await RecurringCardRule.find({ boardId: boardIdOrIds }).select('id');
+    const recurringRuleIds = sails.helpers.utils.mapRecords(recurringRules);
+
+    if (recurringRuleIds.length > 0) {
+      await RecurringCardGeneration.destroy({
+        ruleId: recurringRuleIds,
+        status: RecurringCardGeneration.Statuses.PENDING,
+      }).fetch();
+    }
+
+    await RecurringCardRule.qm.delete({
+      boardId: boardIdOrIds,
+    });
+
     await sails.helpers.lists.deleteRelated(lists);
 
     await Action.qm.update(

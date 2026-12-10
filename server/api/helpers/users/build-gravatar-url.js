@@ -20,6 +20,10 @@ module.exports = {
       return null;
     }
 
+    if (!inputs.record.email) {
+      return null;
+    }
+
     const hash = crypto.createHash('sha256').update(inputs.record.email).digest('hex');
     return `${sails.config.custom.gravatarBaseUrl}${hash}?s=180&d=initials`;
   },

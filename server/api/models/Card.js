@@ -175,6 +175,17 @@ module.exports = {
       type: 'ref',
       columnName: 'due_date',
     },
+    recurringRuleId: {
+      model: 'RecurringCardRule',
+      allowNull: true,
+      columnName: 'recurring_rule_id',
+    },
+    recurringOccurrenceKey: {
+      type: 'string',
+      allowNull: true,
+      maxLength: 64,
+      columnName: 'recurring_occurrence_key',
+    },
     isDueCompleted: {
       type: 'boolean',
       allowNull: true,
