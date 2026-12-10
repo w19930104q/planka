@@ -142,6 +142,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Conținutul acestui atașament este prea mare pentru a fi afișat.',
       copy_inline: 'copie',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Creare tablă',
       createCustomFieldGroup_title: 'Creați grup de câmpuri personalizate',
       createLabel_title: 'Creați etichetă',
@@ -342,6 +343,7 @@ export default {
       noProjects: 'Fără proiecte',
       noSavedFilters: 'Fără filtre salvate',
       noUnreadNotifications: 'Fără notificări necitite.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notificări',
       oldestFirst: 'Cele mai vechi primul',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

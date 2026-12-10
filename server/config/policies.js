@@ -47,6 +47,7 @@ module.exports.policies = {
   'users/delete': ['is-authenticated', 'is-admin'],
 
   'projects/create': ['is-authenticated', 'is-external', 'is-admin-or-project-owner'],
+  'projects/copy': ['is-authenticated', 'is-external', 'is-admin-or-project-owner'],
 
   '_internal/update-config': ['is-authenticated', 'is-internal'],
 

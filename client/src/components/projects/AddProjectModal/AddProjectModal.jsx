@@ -3,11 +3,11 @@
  * Licensed under the Fair Use License: https://github.com/plankanban/planka/blob/master/LICENSE.md
  */
 
-import React, { useCallback, useEffect } from 'react';
+import React, { useCallback, useEffect, useMemo } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useTranslation } from 'react-i18next';
 import TextareaAutosize from 'react-textarea-autosize';
-import { Button, Form, Header, Icon, TextArea } from 'semantic-ui-react';
+import { Button, Dropdown, Form, Header, Icon, TextArea } from 'semantic-ui-react';
 import { usePopup } from '../../../lib/popup';
 import { Input } from '../../../lib/custom-ui';
 
@@ -27,6 +27,8 @@ const AddProjectModal = React.memo(() => {
   );
 
   const { data: defaultData, isSubmitting } = useSelector(selectors.selectProjectCreateForm);
+  const projectModels = useSelector(selectors.selectProjectModels);
+  const currentUser = useSelector(selectors.selectCurrentUserModel);
 
   const dispatch = useDispatch();
   const [t] = useTranslation();
@@ -35,6 +37,7 @@ const AddProjectModal = React.memo(() => {
     name: '',
     description: '',
     type: ProjectTypes.PRIVATE,
+    sourceProjectId: null,
     ...defaultData,
     ...(defaultType && {
       type: defaultType,
@@ -43,11 +46,22 @@ const AddProjectModal = React.memo(() => {
 
   const [nameFieldRef, handleNameFieldRef] = useNestedRef('inputRef');
 
+  const copyableProjects = useMemo(
+    () =>
+      projectModels
+        .filter(
+          (projectModel) => currentUser && projectModel.isExternalAccessibleForUser(currentUser),
+        )
+        .map((projectModel) => projectModel.ref),
+    [currentUser, projectModels],
+  );
+
   const submit = useCallback(() => {
     const cleanData = {
       ...data,
       name: data.name.trim(),
       description: data.description.trim() || null,
+      sourceProjectId: data.sourceProjectId || undefined,
     };
 
     if (!cleanData.name) {
@@ -131,6 +145,22 @@ const AddProjectModal = React.memo(() => {
             minRows={2}
             className={styles.field}
             onKeyDown={handleDescriptionKeyDown}
+            onChange={handleFieldChange}
+          />
+          <div className={styles.text}>{t('common.copyStructureFrom')}</div>
+          <Dropdown
+            fluid
+            selection
+            clearable
+            name="sourceProjectId"
+            options={copyableProjects.map((project) => ({
+              text: project.name,
+              value: project.id,
+            }))}
+            value={data.sourceProjectId || ''}
+            placeholder={t('common.withoutProjectStructure')}
+            disabled={isSubmitting || copyableProjects.length === 0}
+            className={styles.field}
             onChange={handleFieldChange}
           />
           <Button

@@ -145,6 +145,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Il contenuto di questo allegato è troppo grande per essere visualizzato.',
       copy_inline: 'copia',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Crea bacheca',
       createCustomFieldGroup_title: 'Crea campi personalizzati',
       createLabel_title: 'Crea etichetta',
@@ -338,6 +339,7 @@ export default {
       noProjects: 'Nessun progetto',
       noSavedFilters: 'Nessun filtro salvato',
       noUnreadNotifications: 'Nessuna notifica da leggere.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notifiche',
       oldestFirst: 'Dal meno recente',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

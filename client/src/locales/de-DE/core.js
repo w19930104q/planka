@@ -159,6 +159,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Der Inhalt dieses Anhangs ist zu groß für die Anzeige.',
       copy_inline: 'Kopie',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Arbeitsbereich erstellen',
       createCustomFieldGroup_title: 'Feldgruppe erstellen',
       createLabel_title: 'Label erstellen',
@@ -348,6 +349,7 @@ export default {
       noProjects: 'Keine Projekte',
       noSavedFilters: 'Keine gespeicherten Filter',
       noUnreadNotifications: 'Keine ungelesenen Benachrichtigungen.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Benachrichtigungen',
       oldestFirst: 'Älteste zuerst',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

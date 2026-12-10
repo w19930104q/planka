@@ -138,6 +138,7 @@ export default {
       contentExceedsLimit: 'المحتوى يتجاوز {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'محتوى هذا المرفق كبير جداً للعرض.',
       copy_inline: 'نسخ',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'إنشاء لوحة',
       createCustomFieldGroup_title: 'إنشاء مجموعة حقل مخصص',
       createLabel_title: 'إنشاء ملصق',
@@ -328,6 +329,7 @@ export default {
       noProjects: 'لا توجد مشاريع',
       noSavedFilters: 'لا توجد تصفيات محفوظة',
       noUnreadNotifications: 'لا توجد إشعارات غير مقروءة',
+      withoutProjectStructure: 'Blank project',
       notifications: 'الإشعارات',
       oldestFirst: 'الأقدم أولاً',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

@@ -139,6 +139,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Obsah tejto prílohy je príliš veľký na zobrazenie.',
       copy_inline: 'kópia',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Vytvoriť tabuľu',
       createCustomFieldGroup_title: 'Vytvoriť skupinu vlastných polí',
       createLabel_title: 'Vytvoriť štítok',
@@ -341,6 +342,7 @@ export default {
       noProjects: 'Žiadne projekty',
       noSavedFilters: 'Žiadne uložené filtre',
       noUnreadNotifications: 'Žiadne neprečítané oznámenia.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Oznámenia',
       oldestFirst: 'Najstaršie prvé',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

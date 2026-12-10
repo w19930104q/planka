@@ -150,6 +150,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Съдържанието на този прикачен файл е твърде голямо за показване.',
       copy_inline: 'копие',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Създаване на табло',
       createCustomFieldGroup_title: 'Създаване на група персонализирани полета',
       createLabel_title: 'Създаване на етикет',
@@ -312,6 +313,7 @@ export default {
       noSavedFilters: 'Няма запазени филтри',
       noTrustedDevices: 'Няма доверени устройства.',
       noUnreadNotifications: 'Няма непрочетени известия.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Уведомления',
       oldestFirst: 'Първо най-старите',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

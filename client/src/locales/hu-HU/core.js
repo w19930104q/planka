@@ -137,6 +137,7 @@ export default {
       contentExceedsLimit: 'A tartalom meghaladja a(z) {{limit}} korlátot.',
       contentOfThisAttachmentIsTooBigToDisplay: 'A melléklet tartalma túl nagy a megjelenítéshez.',
       copy_inline: 'másolat',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Tábla létrehozása',
       createCustomFieldGroup_title: 'Egyedi mezőcsoport létrehozása',
       createLabel_title: 'Címke létrehozása',
@@ -336,6 +337,7 @@ export default {
       noProjects: 'Nincsenek projektek',
       noSavedFilters: 'Nincsenek mentett szűrők',
       noUnreadNotifications: 'Nincsenek olvasatlan értesítések.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Értesítések',
       oldestFirst: 'Régebbi előre',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

@@ -142,6 +142,7 @@ export default {
       contentExceedsLimit: 'Садржај превазилази {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'Садржај овог прилога је превелик за приказ.',
       copy_inline: 'копија',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Направи таблу',
       createCustomFieldGroup_title: 'Направи групу прилагођених поља',
       createLabel_title: 'Направи ознаку',
@@ -342,6 +343,7 @@ export default {
       noProjects: 'Нема пројеката',
       noSavedFilters: 'Нема сачуваних филтера',
       noUnreadNotifications: 'Нема непрочитаних обавештења.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Обавештења',
       oldestFirst: 'Прво најстарије',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

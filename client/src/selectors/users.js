@@ -24,6 +24,12 @@ const ORDER_BY_ARGS_BY_PROJECTS_ORDER = {
 
 export const selectCurrentUserId = ({ auth: { userId } }) => userId;
 
+export const selectCurrentUserModel = createSelector(
+  orm,
+  (state) => selectCurrentUserId(state),
+  ({ User }, id) => (id ? User.withId(id) : null),
+);
+
 export const makeSelectUserById = () =>
   createSelector(
     orm,

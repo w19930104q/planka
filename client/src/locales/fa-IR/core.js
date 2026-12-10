@@ -147,6 +147,7 @@ export default {
       contentExceedsLimit: 'محتوا از {{limit}} تجاوز کرده است',
       contentOfThisAttachmentIsTooBigToDisplay: 'محتوای این پیوست برای نمایش خیلی بزرگ است.',
       copy_inline: 'کپی',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'ایجاد برد',
       createCustomFieldGroup_title: 'ایجاد گروه فیلد سفارشی',
       createLabel_title: 'ایجاد برچسب',
@@ -309,6 +310,7 @@ export default {
       noSavedFilters: 'فیلتر ذخیره‌شده‌ای وجود ندارد',
       noTrustedDevices: 'دستگاه مورد اعتمادی وجود ندارد.',
       noUnreadNotifications: 'اعلان خوانده نشده‌ای وجود ندارد.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'اعلان‌ها',
       oldestFirst: 'قدیمی‌ترین اول',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

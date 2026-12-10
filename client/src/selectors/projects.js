@@ -12,6 +12,10 @@ import { isLocalId } from '../utils/local-id';
 
 export const selectProjects = createSelector(orm, ({ Project }) => Project.all().toRefArray());
 
+export const selectProjectModels = createSelector(orm, ({ Project }) =>
+  Project.all().toModelArray(),
+);
+
 export const makeSelectProjectById = () =>
   createSelector(
     orm,

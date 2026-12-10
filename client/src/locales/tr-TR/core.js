@@ -147,6 +147,7 @@ export default {
       contentExceedsLimit: 'İçerik {{limit}} sınırını aşıyor',
       contentOfThisAttachmentIsTooBigToDisplay: 'Bu ekin içeriği görüntülenemeyecek kadar büyük.',
       copy_inline: 'kopya',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Pano oluştur',
       createCustomFieldGroup_title: 'Özel alan grubu oluştur',
       createLabel_title: 'Etiket oluştur',
@@ -337,6 +338,7 @@ export default {
       noProjects: 'Proje yok',
       noSavedFilters: 'Kayıtlı filtre yok',
       noUnreadNotifications: 'Okunmamış bildirim yok.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Bildirimler',
       oldestFirst: 'Önce en eski',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

@@ -144,6 +144,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'De inhoud van deze bijlage is te groot om weer te geven.',
       copy_inline: 'kopie',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Bord aanmaken',
       createCustomFieldGroup_title: 'Aangepaste veldgroep maken',
       createLabel_title: 'Label aanmaken',
@@ -335,6 +336,7 @@ export default {
       noProjects: 'Geen projecten',
       noSavedFilters: 'Geen opgeslagen filters',
       noUnreadNotifications: 'Geen ongelezen meldingen.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Meldingen',
       oldestFirst: 'Oudste eerst',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

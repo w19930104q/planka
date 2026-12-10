@@ -38,7 +38,9 @@ export function* toggleHiddenProjects(isVisible) {
 }
 
 export function* createProject(data) {
-  yield put(actions.createProject(omit(data, 'type')));
+  const { sourceProjectId, ...projectData } = data;
+
+  yield put(actions.createProject(omit(projectData, 'type')));
 
   let project;
   let projectManagers;
@@ -47,7 +49,9 @@ export function* createProject(data) {
     ({
       item: project,
       included: { projectManagers },
-    } = yield call(request, api.createProject, data));
+    } = sourceProjectId
+      ? yield call(request, api.copyProject, sourceProjectId, projectData)
+      : yield call(request, api.createProject, projectData));
   } catch (error) {
     yield put(actions.createProject.failure(error));
     return;

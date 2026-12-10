@@ -144,6 +144,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Indholdet af denne vedhæftning er for stort til at blive vist.',
       copy_inline: 'kopi',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Opret tavle',
       createCustomFieldGroup_title: 'Opret brugerdefineret feltgruppe',
       createLabel_title: 'Opret label',
@@ -299,6 +300,7 @@ export default {
       noSavedFilters: 'Ingen gemte filtre',
       noTrustedDevices: 'Ingen betroede enheder.',
       noUnreadNotifications: 'Ingen ulæste notifikationer.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notifikationer',
       oldestFirst: 'Ældste først',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

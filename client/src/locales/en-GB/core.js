@@ -143,6 +143,7 @@ export default {
       contentExceedsLimit: 'Content exceeds {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'Content of this attachment is too big to display.',
       copy_inline: 'copy',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Create Board',
       createCustomFieldGroup_title: 'Create Custom Field Group',
       createLabel_title: 'Create Label',
@@ -326,6 +327,7 @@ export default {
       noProjects: 'No projects',
       noSavedFilters: 'No saved filters',
       noUnreadNotifications: 'No unread notifications.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notifications',
       oldestFirst: 'Oldest first',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

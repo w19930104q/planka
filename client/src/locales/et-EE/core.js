@@ -144,6 +144,7 @@ export default {
       contentExceedsLimit: 'Sisu ületab {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'Sisu seda manusi ei õnnestu kuvada.',
       copy_inline: 'koopia',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Loo tahvel',
       createCustomFieldGroup_title: 'Loo kohandatud väljade grupp',
       createLabel_title: 'Loo silt',
@@ -333,6 +334,7 @@ export default {
       noProjects: 'Projekte pole',
       noSavedFilters: 'Salvestatud filtreid pole',
       noUnreadNotifications: 'Lugemata teavitused.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Teavitused',
       oldestFirst: 'Kõige vanem',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

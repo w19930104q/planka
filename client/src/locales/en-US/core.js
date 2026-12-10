@@ -138,6 +138,7 @@ export default {
       contentExceedsLimit: 'Content exceeds {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'Content of this attachment is too big to display.',
       copy_inline: 'copy',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Create Board',
       createCustomFieldGroup_title: 'Create Custom Field Group',
       createLabel_title: 'Create Label',
@@ -472,6 +473,7 @@ export default {
       webhooks: 'Webhooks',
       whatsNew_title: "What's New",
       withoutBaseGroup: 'Without base group',
+      withoutProjectStructure: 'Blank project',
       writeComment: 'Write a comment...',
     },
 

@@ -158,6 +158,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Το περιεχόμενο αυτού του συνημμένου είναι πολύ μεγάλο για εμφάνιση.',
       copy_inline: 'αντίγραφο',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Δημιουργία πίνακα',
       createCustomFieldGroup_title: 'Δημιουργία ομάδας προσαρμοσμένων πεδίων',
       createLabel_title: 'Δημιουργία ετικέτας',
@@ -350,6 +351,7 @@ export default {
       noProjects: 'Δεν υπάρχουν έργα',
       noSavedFilters: 'Δεν υπάρχουν αποθηκευμένα φίλτρα',
       noUnreadNotifications: 'Δεν υπάρχουν μη αναγνωσμένες ειδοποιήσεις.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Ειδοποιήσεις',
       oldestFirst: 'Παλαιότερα πρώτα',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

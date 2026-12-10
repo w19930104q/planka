@@ -145,6 +145,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Konten lampiran ini terlalu besar untuk ditampilkan.',
       copy_inline: 'salinan',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Buat papan',
       createCustomFieldGroup_title: 'Buat grup bidang kustom',
       createLabel_title: 'Buat label',
@@ -327,6 +328,7 @@ export default {
       noProjects: 'Tidak ada projek',
       noSavedFilters: 'Tidak ada filter tersimpan',
       noUnreadNotifications: 'Tiada notifikasi yang belum dibaca.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notifikasi',
       oldestFirst: 'Terlama dulu',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

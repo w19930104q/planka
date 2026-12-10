@@ -136,6 +136,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         '이 첨부 파일의 내용이 너무 커서 표시할 수 없습니다.',
       copy_inline: '복사',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: '보드 생성',
       createCustomFieldGroup_title: '사용자 정의 필드 그룹 생성',
       createLabel_title: '라벨 생성',
@@ -290,6 +291,7 @@ export default {
       noSavedFilters: '저장된 필터 없음',
       noTrustedDevices: '신뢰할 수 있는 기기가 없습니다.',
       noUnreadNotifications: '읽지 않은 알림 없음.',
+      withoutProjectStructure: 'Blank project',
       notifications: '알림',
       oldestFirst: '오래된 순',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

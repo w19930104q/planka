@@ -150,6 +150,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Innehållet i den här bilagan är för stort för att visas.',
       copy_inline: 'kopia',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Skapa tavla',
       createCustomFieldGroup_title: 'Skapa anpassad fältgrupp',
       createLabel_title: 'Skapa etikett',
@@ -348,6 +349,7 @@ export default {
       noProjects: 'Inga projekt',
       noSavedFilters: 'Inga sparade filter',
       noUnreadNotifications: 'Inga olästa aviseringar.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Aviseringar',
       oldestFirst: 'Äldsta först',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

@@ -145,6 +145,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Вміст цього вкладення занадто великий для відображення.',
       copy_inline: 'копія',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Створити дошку',
       createCustomFieldGroup_title: 'Створити групу користувацьких полів',
       createLabel_title: 'Створити мітку',
@@ -347,6 +348,7 @@ export default {
       noProjects: 'Немає проектів',
       noSavedFilters: 'Немає збережених фільтрів',
       noUnreadNotifications: 'Немає непрочитаних сповіщень.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Сповіщення',
       oldestFirst: 'Найстарший перший',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

@@ -148,6 +148,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         "El contingut d'aquest fitxer adjunt és massa gran per mostrar-se.",
       copy_inline: 'còpia',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Crear tauler',
       createCustomFieldGroup_title: 'Crear grup de camps personalitzats',
       createLabel_title: 'Crear etiqueta',
@@ -303,6 +304,7 @@ export default {
       noSavedFilters: 'No hi ha filtres desats',
       noTrustedDevices: 'No hi ha dispositius de confiança.',
       noUnreadNotifications: 'No hi ha notificacions sense llegir.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notificacions',
       oldestFirst: 'Més antics primer',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

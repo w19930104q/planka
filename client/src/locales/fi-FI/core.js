@@ -141,6 +141,7 @@ export default {
       contentExceedsLimit: 'Sisältö ylittää rajan {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'Liitteen sisältö on liian suuri näytettäväksi.',
       copy_inline: 'kopio',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Luo taulu',
       createCustomFieldGroup_title: 'Luo mukautettujen kenttien ryhmä',
       createLabel_title: 'Luo tunniste',
@@ -331,6 +332,7 @@ export default {
       noProjects: 'Ei projekteja',
       noSavedFilters: 'Ei tallennettuja suodattimia',
       noUnreadNotifications: 'Ei lukemattomia ilmoituksia.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Ilmoitukset',
       oldestFirst: 'Vanhimmat ensin',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

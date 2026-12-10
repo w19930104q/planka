@@ -148,6 +148,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Le contenu de cette pièce jointe est trop volumineux pour être affiché.',
       copy_inline: 'copie',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Créer un tableau',
       createCustomFieldGroup_title: 'Créer un groupe de champs personnalisés',
       createLabel_title: 'Créer une étiquette',
@@ -348,6 +349,7 @@ export default {
       noProjects: 'Pas de projet',
       noSavedFilters: 'Pas de filtre sauvegardé',
       noUnreadNotifications: 'Aucune notification non lue.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notifications',
       oldestFirst: 'Le plus ancien en premier',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

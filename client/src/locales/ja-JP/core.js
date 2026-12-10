@@ -141,6 +141,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'この添付ファイルのコンテンツは表示するには大きすぎます。',
       copy_inline: 'コピー',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'ボードを作成',
       createCustomFieldGroup_title: 'カスタムフィールドグループを作成',
       createLabel_title: 'ラベルを作成',
@@ -330,6 +331,7 @@ export default {
       noProjects: 'プロジェクトがありません',
       noSavedFilters: '保存した絞り込みがありません',
       noUnreadNotifications: '未読の通知はありません。',
+      withoutProjectStructure: 'Blank project',
       notifications: '通知',
       oldestFirst: '古い順',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

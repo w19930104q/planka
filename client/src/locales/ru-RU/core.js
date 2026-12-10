@@ -145,6 +145,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Содержимое этого вложения слишком большое для отображения.',
       copy_inline: 'копия',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Создание доски',
       createCustomFieldGroup_title: 'Создать группу настраиваемых полей',
       createLabel_title: 'Создание метки',
@@ -307,6 +308,7 @@ export default {
       noSavedFilters: 'Сохранённых фильтров нет',
       noTrustedDevices: 'Доверенных устройств нет.',
       noUnreadNotifications: 'Уведомлений нет.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Уведомления',
       oldestFirst: 'Старые первые',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

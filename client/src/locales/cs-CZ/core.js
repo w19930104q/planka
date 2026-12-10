@@ -140,6 +140,7 @@ export default {
       contentExceedsLimit: 'Obsah překračuje {{limit}}',
       contentOfThisAttachmentIsTooBigToDisplay: 'Obsah této přílohy je příliš velký na zobrazení.',
       copy_inline: 'kopie',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Vytvořit nástěnku',
       createCustomFieldGroup_title: 'Vytvořit vlastní skupinu polí',
       createLabel_title: 'Vytvořit štítek',
@@ -341,6 +342,7 @@ export default {
       noProjects: 'Žádné projekty',
       noSavedFilters: 'Žádné uložené filtry',
       noUnreadNotifications: 'Žádné nepřečtené oznámení.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Oznámení',
       oldestFirst: 'Nejstarší',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

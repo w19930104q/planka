@@ -145,6 +145,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'Nội dung của tệp đính kèm này quá lớn để hiển thị.',
       copy_inline: 'bản sao',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Tạo bảng',
       createCustomFieldGroup_title: 'Tạo nhóm trường tùy chỉnh',
       createLabel_title: 'Tạo nhãn',
@@ -332,6 +333,7 @@ export default {
       noProjects: 'Không có dự án nào',
       noSavedFilters: 'Không có bộ lọc nào được lưu',
       noUnreadNotifications: 'Không có thông báo chưa đọc.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Thông báo',
       oldestFirst: 'Cũ nhất trước',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

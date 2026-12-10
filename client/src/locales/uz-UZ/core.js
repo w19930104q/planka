@@ -141,6 +141,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         "Ushbu ilovaning mazmuni ko'rsatish uchun juda katta.",
       copy_inline: 'nusxa',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Doska yaratish',
       createCustomFieldGroup_title: 'Maxsus maydon guruhi yaratish',
       createLabel_title: 'Yorliq yaratish',
@@ -332,6 +333,7 @@ export default {
       noProjects: "Loyihalar yo'q",
       noSavedFilters: "Saqlangan filterlar yo'q",
       noUnreadNotifications: "O'qilmagan bildirishnomalar yo'q.",
+      withoutProjectStructure: 'Blank project',
       notifications: 'Bildirishnomalar',
       oldestFirst: 'Avval eskisi',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:

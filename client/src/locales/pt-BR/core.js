@@ -146,6 +146,7 @@ export default {
       contentOfThisAttachmentIsTooBigToDisplay:
         'O conteúdo deste anexo é muito grande para ser exibido.',
       copy_inline: 'cópia',
+      copyStructureFrom: 'Copy structure from',
       createBoard_title: 'Criar quadro',
       createCustomFieldGroup_title: 'Criar grupo de campo personalizado',
       createLabel_title: 'Criar rótulo',
@@ -346,6 +347,7 @@ export default {
       noProjects: 'Sem projetos',
       noSavedFilters: 'Sem filtros salvos',
       noUnreadNotifications: 'Nenhuma notificação não lida.',
+      withoutProjectStructure: 'Blank project',
       notifications: 'Notificações',
       oldestFirst: 'Mais antigos primeiro',
       onlyOneManagerShouldRemainToMakeThisProjectPrivate:
